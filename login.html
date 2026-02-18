@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صحيفة الذكاء الاصطناعي — تسجيل الدخول</title>
+  <link rel="stylesheet" href="css/login.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Animated background particles -->
+  <div class="particles" id="particles"></div>
+
+  <div class="login-wrapper">
+    <!-- Left panel -->
+    <div class="login-left">
+      <div class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="30" r="28" stroke="url(#grad1)" stroke-width="2.5"/>
+            <path d="M20 30 Q30 15 40 30 Q30 45 20 30Z" fill="url(#grad2)" opacity="0.9"/>
+            <circle cx="30" cy="30" r="5" fill="#fff"/>
+            <defs>
+              <linearGradient id="grad1" x1="0" y1="0" x2="60" y2="60">
+                <stop offset="0%" stop-color="#00d4ff"/>
+                <stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient>
+              <linearGradient id="grad2" x1="0" y1="0" x2="60" y2="60">
+                <stop offset="0%" stop-color="#00d4ff"/>
+                <stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h1 class="brand-name">مستقبل<span>AI</span></h1>
+        <p class="brand-tagline">صحيفتك الإلكترونية في عالم الذكاء الاصطناعي</p>
+      </div>
+
+      <div class="features">
+        <div class="feature-item">
+          <span class="feature-icon">🤖</span>
+          <div>
+            <h3>أحدث الأخبار</h3>
+            <p>تابع آخر التطورات في مجال الذكاء الاصطناعي</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🧠</span>
+          <div>
+            <h3>مقالات متعمقة</h3>
+            <p>تحليلات وشروحات من خبراء التقنية</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <span class="feature-icon">🚀</span>
+          <div>
+            <h3>ابتكارات مستقبلية</h3>
+            <p>استشراف مستقبل التكنولوجيا والذكاء الاصطناعي</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right panel — login form -->
+    <div class="login-right">
+      <div class="login-card">
+        <div class="login-header">
+          <h2>مرحباً بعودتك</h2>
+          <p>سجّل دخولك للوصول إلى الصحيفة</p>
+        </div>
+
+        <form id="loginForm" class="login-form" novalidate>
+          <div class="form-group">
+            <label for="email">البريد الإلكتروني</label>
+            <div class="input-wrapper">
+              <span class="input-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </span>
+              <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" />
+            </div>
+            <span class="error-msg" id="emailError"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="password">كلمة المرور</label>
+            <div class="input-wrapper">
+              <span class="input-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                </svg>
+              </span>
+              <input type="password" id="password" name="password" placeholder="••••••••" autocomplete="current-password" />
+              <button type="button" class="toggle-password" onclick="togglePassword()">
+                <svg id="eyeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+            <span class="error-msg" id="passwordError"></span>
+          </div>
+
+          <div class="form-options">
+            <label class="remember-me">
+              <input type="checkbox" id="remember" />
+              <span class="checkmark"></span>
+              تذكرني
+            </label>
+            <a href="#" class="forgot-link">نسيت كلمة المرور؟</a>
+          </div>
+
+          <button type="submit" class="login-btn" id="loginBtn">
+            <span class="btn-text">تسجيل الدخول</span>
+            <span class="btn-loader" id="btnLoader"></span>
+          </button>
+
+          <div class="divider"><span>أو</span></div>
+
+          <div class="hint-box">
+            <p>للتجربة استخدم:</p>
+            <p><strong>البريد:</strong> admin@ai-news.com</p>
+            <p><strong>كلمة المرور:</strong> 123456</p>
+          </div>
+
+          <p class="signup-link">ليس لديك حساب؟ <a href="#">إنشاء حساب جديد</a></p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/login.js"></script>
+</body>
+</html>

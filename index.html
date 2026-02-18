@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مستقبل AI — الصحيفة الإلكترونية للذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-brand">
+        <div class="brand-logo">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="30" r="28" stroke="url(#ng1)" stroke-width="2.5"/>
+            <path d="M20 30 Q30 15 40 30 Q30 45 20 30Z" fill="url(#ng2)" opacity="0.9"/>
+            <circle cx="30" cy="30" r="5" fill="#fff"/>
+            <defs>
+              <linearGradient id="ng1" x1="0" y1="0" x2="60" y2="60">
+                <stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient>
+              <linearGradient id="ng2" x1="0" y1="0" x2="60" y2="60">
+                <stop offset="0%" stop-color="#00d4ff"/><stop offset="100%" stop-color="#7b2ff7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">مستقبل<strong>AI</strong></span>
+          <span class="brand-sub">الصحيفة الإلكترونية</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active" data-section="home">الرئيسية</a>
+        <a href="#articles" class="nav-link" data-section="articles">المقالات</a>
+        <a href="#gallery" class="nav-link" data-section="gallery">معرض الصور</a>
+        <a href="#categories" class="nav-link" data-section="categories">التصنيفات</a>
+        <a href="#about" class="nav-link" data-section="about">عن الصحيفة</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="search-btn" id="searchToggle" title="بحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </button>
+        <div class="user-menu" id="userMenu">
+          <div class="user-avatar">م</div>
+          <span class="user-name" id="userName">مدير</span>
+          <div class="user-dropdown" id="userDropdown">
+            <a href="#" class="dropdown-item">الملف الشخصي</a>
+            <a href="#" class="dropdown-item">الإعدادات</a>
+            <hr class="dropdown-divider"/>
+            <a href="#" class="dropdown-item logout" id="logoutBtn">تسجيل الخروج</a>
+          </div>
+        </div>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search bar -->
+    <div class="search-bar" id="searchBar">
+      <div class="search-inner">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input type="text" id="searchInput" placeholder="ابحث في المقالات..." />
+        <button id="searchClose">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/ai-hero.webp" alt="الذكاء الاصطناعي" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        أخبار عاجلة
+      </div>
+      <h1 class="hero-title">ثورة الذكاء الاصطناعي<br/><span>تُعيد تشكيل العالم</span></h1>
+      <p class="hero-desc">
+        اكتشف أحدث التطورات والابتكارات في مجال الذكاء الاصطناعي، من التعلم الآلي
+        إلى الروبوتات المتقدمة والتطبيقات التي تغير حياتنا اليومية.
+      </p>
+      <div class="hero-actions">
+        <a href="#articles" class="btn-primary">استكشف المقالات</a>
+        <a href="#gallery" class="btn-secondary">معرض الصور</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num" data-target="150">0</span><span class="stat-label">مقال</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="50">0</span><span class="stat-label">ألف قارئ</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num" data-target="12">0</span><span class="stat-label">تصنيف</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-indicator">
+        <span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker-wrap">
+    <div class="ticker-label">عاجل</div>
+    <div class="ticker-content">
+      <div class="ticker-inner" id="tickerInner">
+        <span>GPT-5 يُحقق قفزة نوعية في الفهم اللغوي &nbsp;•&nbsp;</span>
+        <span>روبوتات الجيل الجديد تدخل المستشفيات &nbsp;•&nbsp;</span>
+        <span>الذكاء الاصطناعي يكتشف دواءً جديداً لمرض السرطان &nbsp;•&nbsp;</span>
+        <span>تسلا تطلق نظام القيادة الذاتية الكاملة &nbsp;•&nbsp;</span>
+        <span>مايكروسوفت تستثمر 10 مليارات في OpenAI &nbsp;•&nbsp;</span>
+        <span>الذكاء الاصطناعي يتفوق على الإنسان في تشخيص الأمراض &nbsp;•&nbsp;</span>
+        <span>GPT-5 يُحقق قفزة نوعية في الفهم اللغوي &nbsp;•&nbsp;</span>
+        <span>روبوتات الجيل الجديد تدخل المستشفيات &nbsp;•&nbsp;</span>
+        <span>الذكاء الاصطناعي يكتشف دواءً جديداً لمرض السرطان &nbsp;•&nbsp;</span>
+        <span>تسلا تطلق نظام القيادة الذاتية الكاملة &nbsp;•&nbsp;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main class="main-content">
+
+    <!-- ===== FEATURED ARTICLES ===== -->
+    <section class="section" id="articles">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-tag">المقالات</span>
+          <h2 class="section-title">أبرز المقالات</h2>
+        </div>
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-tab active" data-filter="all">الكل</button>
+          <button class="filter-tab" data-filter="tech">التقنية</button>
+          <button class="filter-tab" data-filter="health">الصحة</button>
+          <button class="filter-tab" data-filter="auto">السيارات</button>
+          <button class="filter-tab" data-filter="future">المستقبل</button>
+        </div>
+      </div>
+
+      <!-- Featured large card -->
+      <div class="featured-grid">
+        <article class="featured-card" data-category="tech">
+          <div class="card-img-wrap">
+            <img src="images/ai-tech.jpg" alt="تقنية الذكاء الاصطناعي" loading="lazy" />
+            <div class="card-overlay"></div>
+            <span class="card-badge tech">التقنية</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta">
+              <span class="meta-date">15 فبراير 2026</span>
+              <span class="meta-read">5 دقائق قراءة</span>
+            </div>
+            <h3 class="card-title">كيف يُعيد الذكاء الاصطناعي تشكيل صناعة التكنولوجيا في 2026</h3>
+            <p class="card-excerpt">
+              يشهد عالم التكنولوجيا تحولات جذرية غير مسبوقة بفضل الذكاء الاصطناعي، إذ باتت الشركات الكبرى تعتمد
+              على نماذج اللغة الكبيرة وتقنيات التعلم العميق لتطوير منتجاتها وخدماتها بشكل متسارع.
+            </p>
+            <a href="#" class="read-more" onclick="openArticle(0); return false;">اقرأ المزيد ←</a>
+          </div>
+        </article>
+
+        <div class="featured-side">
+          <article class="side-card" data-category="health">
+            <div class="side-img">
+              <img src="images/ai-health.jpg" alt="الذكاء الاصطناعي في الصحة" loading="lazy" />
+              <span class="card-badge health">الصحة</span>
+            </div>
+            <div class="side-body">
+              <div class="card-meta">
+                <span class="meta-date">12 فبراير 2026</span>
+                <span class="meta-read">4 دقائق</span>
+              </div>
+              <h4>الذكاء الاصطناعي يُحدث ثورة في تشخيص الأمراض</h4>
+              <p>نماذج الذكاء الاصطناعي تتجاوز دقة الأطباء في الكشف المبكر عن السرطان بنسبة 94%.</p>
+              <a href="#" class="read-more" onclick="openArticle(1); return false;">اقرأ المزيد ←</a>
+            </div>
+          </article>
+
+          <article class="side-card" data-category="auto">
+            <div class="side-img">
+              <img src="images/ai-car.jpg" alt="السيارات ذاتية القيادة" loading="lazy" />
+              <span class="card-badge auto">السيارات</span>
+            </div>
+            <div class="side-body">
+              <div class="card-meta">
+                <span class="meta-date">10 فبراير 2026</span>
+                <span class="meta-read">6 دقائق</span>
+              </div>
+              <h4>السيارات ذاتية القيادة: هل نحن على أعتاب ثورة النقل؟</h4>
+              <p>شركات عالمية تتسابق لإطلاق سيارات بلا سائق في الأسواق التجارية خلال 2026.</p>
+              <a href="#" class="read-more" onclick="openArticle(2); return false;">اقرأ المزيد ←</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- Articles grid -->
+      <div class="articles-grid" id="articlesGrid">
+
+        <article class="article-card" data-category="tech">
+          <div class="article-img">
+            <img src="images/ai-robot.jpg" alt="روبوت الذكاء الاصطناعي" loading="lazy" />
+            <span class="card-badge tech">التقنية</span>
+          </div>
+          <div class="article-body">
+            <div class="card-meta">
+              <span class="meta-date">8 فبراير 2026</span>
+              <span class="meta-read">7 دقائق</span>
+            </div>
+            <h4>روبوتات الجيل الخامس: قفزة نوعية في الذكاء الاصطناعي المجسّد</h4>
+            <p>الروبوتات الحديثة تُدمج بين الذكاء الاصطناعي العام وقدرات حركية متطورة تُحاكي الإنسان.</p>
+            <div class="article-footer">
+              <div class="author">
+                <div class="author-avatar">أ</div>
+                <span>أحمد الرشيدي</span>
+              </div>
+              <a href="#" class="read-more" onclick="openArticle(3); return false;">اقرأ ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="future">
+          <div class="article-img">
+            <img src="images/ai-brain.jpg" alt="الشبكات العصبية" loading="lazy" />
+            <span class="card-badge future">المستقبل</span>
+          </div>
+          <div class="article-body">
+            <div class="card-meta">
+              <span class="meta-date">5 فبراير 2026</span>
+              <span class="meta-read">8 دقائق</span>
+            </div>
+            <h4>الشبكات العصبية الاصطناعية: محاكاة العقل البشري رقمياً</h4>
+            <p>كيف تعمل الشبكات العصبية العميقة وما هي حدودها الحالية مقارنةً بالدماغ البشري؟</p>
+            <div class="article-footer">
+              <div class="author">
+                <div class="author-avatar">س</div>
+                <span>سارة المنصور</span>
+              </div>
+              <a href="#" class="read-more" onclick="openArticle(4); return false;">اقرأ ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="tech">
+          <div class="article-img">
+            <img src="images/ai-neural.jpg" alt="التعلم الآلي" loading="lazy" />
+            <span class="card-badge tech">التقنية</span>
+          </div>
+          <div class="article-body">
+            <div class="card-meta">
+              <span class="meta-date">3 فبراير 2026</span>
+              <span class="meta-read">5 دقائق</span>
+            </div>
+            <h4>التعلم الآلي: من النظرية إلى التطبيقات العملية في حياتنا</h4>
+            <p>استعراض شامل لأبرز تطبيقات التعلم الآلي في القطاعات المختلفة وتأثيرها على سوق العمل.</p>
+            <div class="article-footer">
+              <div class="author">
+                <div class="author-avatar">م</div>
+                <span>محمد العتيبي</span>
+              </div>
+              <a href="#" class="read-more" onclick="openArticle(5); return false;">اقرأ ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="health">
+          <div class="article-img">
+            <img src="images/ai-health.jpg" alt="الذكاء الاصطناعي والصحة" loading="lazy" />
+            <span class="card-badge health">الصحة</span>
+          </div>
+          <div class="article-body">
+            <div class="card-meta">
+              <span class="meta-date">1 فبراير 2026</span>
+              <span class="meta-read">6 دقائق</span>
+            </div>
+            <h4>الطب الشخصي بالذكاء الاصطناعي: علاج مُصمَّم لكل مريض</h4>
+            <p>كيف يُحلل الذكاء الاصطناعي الجينوم البشري لتصميم بروتوكولات علاجية فردية دقيقة.</p>
+            <div class="article-footer">
+              <div class="author">
+                <div class="author-avatar">ن</div>
+                <span>نورا الزهراني</span>
+              </div>
+              <a href="#" class="read-more" onclick="openArticle(6); return false;">اقرأ ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="auto">
+          <div class="article-img">
+            <img src="images/ai-autonomous.jpg" alt="المركبات المستقلة" loading="lazy" />
+            <span class="card-badge auto">السيارات</span>
+          </div>
+          <div class="article-body">
+            <div class="card-meta">
+              <span class="meta-date">28 يناير 2026</span>
+              <span class="meta-read">5 دقائق</span>
+            </div>
+            <h4>مستقبل النقل: مدن ذكية وسيارات تتحدث مع بعضها</h4>
+            <p>رؤية مستقبلية لمنظومة نقل متكاملة تعتمد على الذكاء الاصطناعي وإنترنت الأشياء.</p>
+            <div class="article-footer">
+              <div class="author">
+                <div class="author-avatar">ع</div>
+                <span>عمر الحربي</span>
+              </div>
+              <a href="#" class="read-more" onclick="openArticle(7); return false;">اقرأ ←</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-category="future">
+          <div class="article-img">
+            <img src="images/ai-tech.jpg" alt="مستقبل الذكاء الاصطناعي" loading="lazy" />
+            <span class="card-badge future">المستقبل</span>
+          </div>
+          <div class="article-body">
+            <div class="card-meta">
+              <span class="meta-date">25 يناير 2026</span>
+              <span class="meta-read">9 دقائق</span>
+            </div>
+            <h4>الذكاء الاصطناعي العام: هل اقتربنا من تحقيق الحلم؟</h4>
+            <p>تحليل معمّق لمفهوم الذكاء الاصطناعي العام ومدى قرب البشرية من بناء آلة تفكر كالإنسان.</p>
+            <div class="article-footer">
+              <div class="author">
+                <div class="author-avatar">ف</div>
+                <span>فيصل القحطاني</span>
+              </div>
+              <a href="#" class="read-more" onclick="openArticle(8); return false;">اقرأ ←</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== PHOTO GALLERY ===== -->
+    <section class="section gallery-section" id="gallery">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-tag">الصور</span>
+          <h2 class="section-title">معرض صور الذكاء الاصطناعي</h2>
+        </div>
+        <p class="section-desc">استكشف عالم الذكاء الاصطناعي من خلال مجموعة مختارة من الصور التقنية المذهلة</p>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item large" onclick="openLightbox(0)">
+          <img src="images/ai-hero.webp" alt="الذكاء الاصطناعي" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>الذكاء الاصطناعي والإنسانية</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(1)">
+          <img src="images/ai-robot.jpg" alt="روبوت" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>روبوتات المستقبل</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(2)">
+          <img src="images/ai-brain.jpg" alt="الدماغ الرقمي" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>الدماغ الرقمي</p>
+          </div>
+        </div>
+        <div class="gallery-item tall" onclick="openLightbox(3)">
+          <img src="images/ai-neural.jpg" alt="الشبكات العصبية" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>الشبكات العصبية</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(4)">
+          <img src="images/ai-car.jpg" alt="السيارات ذاتية القيادة" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>السيارات الذكية</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(5)">
+          <img src="images/ai-health.jpg" alt="الذكاء الاصطناعي الطبي" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>الذكاء الاصطناعي الطبي</p>
+          </div>
+        </div>
+        <div class="gallery-item wide" onclick="openLightbox(6)">
+          <img src="images/ai-tech.jpg" alt="تقنية المستقبل" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>تقنية المستقبل</p>
+          </div>
+        </div>
+        <div class="gallery-item" onclick="openLightbox(7)">
+          <img src="images/ai-autonomous.jpg" alt="المركبات المستقلة" loading="lazy" />
+          <div class="gallery-overlay">
+            <span class="gallery-icon">🔍</span>
+            <p>المركبات المستقلة</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CATEGORIES ===== -->
+    <section class="section" id="categories">
+      <div class="section-header">
+        <div class="section-title-wrap">
+          <span class="section-tag">التصنيفات</span>
+          <h2 class="section-title">استكشف حسب التصنيف</h2>
+        </div>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card cat-tech">
+          <div class="cat-icon">💻</div>
+          <h3>التقنية</h3>
+          <p>أحدث التطورات التقنية في عالم الذكاء الاصطناعي</p>
+          <span class="cat-count">48 مقال</span>
+        </div>
+        <div class="category-card cat-health">
+          <div class="cat-icon">🏥</div>
+          <h3>الصحة والطب</h3>
+          <p>تطبيقات الذكاء الاصطناعي في القطاع الصحي</p>
+          <span class="cat-count">32 مقال</span>
+        </div>
+        <div class="category-card cat-auto">
+          <div class="cat-icon">🚗</div>
+          <h3>السيارات والنقل</h3>
+          <p>ثورة المركبات الذكية وأنظمة القيادة الذاتية</p>
+          <span class="cat-count">25 مقال</span>
+        </div>
+        <div class="category-card cat-future">
+          <div class="cat-icon">🔮</div>
+          <h3>مستقبل الذكاء الاصطناعي</h3>
+          <p>توقعات وتحليلات حول مستقبل الذكاء الاصطناعي</p>
+          <span class="cat-count">20 مقال</span>
+        </div>
+        <div class="category-card cat-ethics">
+          <div class="cat-icon">⚖️</div>
+          <h3>الأخلاقيات والمجتمع</h3>
+          <p>التأثيرات الاجتماعية والأخلاقية للذكاء الاصطناعي</p>
+          <span class="cat-count">18 مقال</span>
+        </div>
+        <div class="category-card cat-business">
+          <div class="cat-icon">📈</div>
+          <h3>الأعمال والاقتصاد</h3>
+          <p>كيف يُحوّل الذكاء الاصطناعي قطاع الأعمال</p>
+          <span class="cat-count">27 مقال</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter-section" id="about">
+      <div class="newsletter-content">
+        <div class="newsletter-icon">📧</div>
+        <h2>اشترك في نشرتنا البريدية</h2>
+        <p>احصل على أحدث مقالات وأخبار الذكاء الاصطناعي مباشرةً في بريدك الإلكتروني</p>
+        <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+          <input type="email" placeholder="أدخل بريدك الإلكتروني..." />
+          <button type="submit">اشترك الآن</button>
+        </form>
+        <p class="newsletter-note">بالاشتراك توافق على سياسة الخصوصية. يمكنك إلغاء الاشتراك في أي وقت.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>مستقبل<span>AI</span></h3>
+        <p>صحيفتك الإلكترونية المتخصصة في أخبار وتحليلات الذكاء الاصطناعي والتقنية الحديثة.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" title="تويتر">𝕏</a>
+          <a href="#" class="social-link" title="لينكدإن">in</a>
+          <a href="#" class="social-link" title="يوتيوب">▶</a>
+          <a href="#" class="social-link" title="إنستغرام">◉</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#articles">المقالات</a></li>
+          <li><a href="#gallery">معرض الصور</a></li>
+          <li><a href="#categories">التصنيفات</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>التصنيفات</h4>
+        <ul>
+          <li><a href="#">التقنية</a></li>
+          <li><a href="#">الصحة والطب</a></li>
+          <li><a href="#">السيارات</a></li>
+          <li><a href="#">المستقبل</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>عن الصحيفة</h4>
+        <ul>
+          <li><a href="#">من نحن</a></li>
+          <li><a href="#">سياسة الخصوصية</a></li>
+          <li><a href="#">اتصل بنا</a></li>
+          <li><a href="#">الإعلانات</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 مستقبل AI — جميع الحقوق محفوظة</p>
+      <p>صُنع بـ ❤️ لعشاق التكنولوجيا</p>
+    </div>
+  </footer>
+
+  <!-- ===== ARTICLE MODAL ===== -->
+  <div class="modal-overlay" id="articleModal" onclick="closeModal(event)">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeArticle()">✕</button>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)">
+    <button class="lb-close" onclick="closeLightbox()">✕</button>
+    <button class="lb-prev" onclick="lbNav(-1)">‹</button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="" />
+      <p id="lbCaption"></p>
+    </div>
+    <button class="lb-next" onclick="lbNav(1)">›</button>
+  </div>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
